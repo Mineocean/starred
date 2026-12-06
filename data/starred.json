@@ -4,8 +4,8 @@
     "html_url": "https://github.com/ccch1mneyyy/dsh-Go",
     "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
     "language": "Dart",
-    "stargazers_count": 38570,
-    "forks_count": 1828,
+    "stargazers_count": 39332,
+    "forks_count": 1883,
     "topics": [
       "ai-agent",
       "android",
@@ -22,7 +22,7 @@
     "archived": false,
     "fork": false,
     "created_at": "2026-10-25T08:09:52Z",
-    "pushed_at": "2026-12-05T11:55:37Z",
+    "pushed_at": "2026-12-06T11:34:58Z",
     "license": "AGPL-3.0"
   },
   {
@@ -30,8 +30,8 @@
     "html_url": "https://github.com/yetone/magpie",
     "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
     "language": "Go",
-    "stargazers_count": 45876,
-    "forks_count": 4229,
+    "stargazers_count": 46097,
+    "forks_count": 4265,
     "topics": [
       "ai-agents",
       "chatgpt",
@@ -52,7 +52,7 @@
     "archived": false,
     "fork": false,
     "created_at": "2026-09-23T16:22:35Z",
-    "pushed_at": "2026-12-05T11:55:38Z",
+    "pushed_at": "2026-12-06T11:38:48Z",
     "license": "MIT"
   },
   {
@@ -60,8 +60,8 @@
     "html_url": "https://github.com/INK-Q/agy-fast",
     "description": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
     "language": "TypeScript",
-    "stargazers_count": 4103,
-    "forks_count": 210,
+    "stargazers_count": 4280,
+    "forks_count": 218,
     "topics": [
       "ai-agent",
       "ai-coding",
@@ -87,7 +87,7 @@
     "archived": false,
     "fork": false,
     "created_at": "2026-11-19T04:58:46Z",
-    "pushed_at": "2026-12-01T10:05:33Z",
+    "pushed_at": "2026-12-06T11:27:41Z",
     "license": "MIT"
   },
   {
@@ -95,8 +95,8 @@
     "html_url": "https://github.com/RMvdesi/obsidian-prism",
     "description": "Optical UI, damped-spring choreography, 512K shallow-water vial, pixel mascots & dual-mode thought suite for Antigravity (GPL-3.0)",
     "language": "JavaScript",
-    "stargazers_count": 4592,
-    "forks_count": 219,
+    "stargazers_count": 4706,
+    "forks_count": 224,
     "topics": [
       "antigravity",
       "desktop-customization",
@@ -111,7 +111,7 @@
     "archived": false,
     "fork": false,
     "created_at": "2026-11-17T02:50:21Z",
-    "pushed_at": "2026-12-04T15:42:41Z",
+    "pushed_at": "2026-12-06T06:58:59Z",
     "license": "GPL-3.0"
   },
   {
@@ -119,8 +119,8 @@
     "html_url": "https://github.com/Eynnzerr/TelemetryCleaner",
     "description": "基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块",
     "language": "Kotlin",
-    "stargazers_count": 5756,
-    "forks_count": 369,
+    "stargazers_count": 5909,
+    "forks_count": 375,
     "topics": [],
     "archived": false,
     "fork": false,
@@ -133,13 +133,13 @@
     "html_url": "https://github.com/Anarcadia/chuanban-antigravity-theme-patch",
     "description": "Antigravity 桌面版UI美化+汉化+字体补丁，采用Skill引导自部署方式：采用暖纸配色三预设 + 更纱/Anthropic 三层字体 + 局部汉化 + 设置死锁修复，CDP 无侵入运行时注入",
     "language": "JavaScript",
-    "stargazers_count": 1141,
-    "forks_count": 60,
+    "stargazers_count": 1152,
+    "forks_count": 61,
     "topics": [],
     "archived": false,
     "fork": false,
     "created_at": "2026-10-18T12:38:46Z",
-    "pushed_at": "2026-12-05T07:04:20Z",
+    "pushed_at": "2026-12-06T07:04:31Z",
     "license": "MIT"
   },
   {
@@ -147,15 +147,15 @@
     "html_url": "https://github.com/Water-Run/deepseek-harness-uncensored",
     "description": "更自由的探索未至之境.",
     "language": "TypeScript",
-    "stargazers_count": 518,
-    "forks_count": 132,
+    "stargazers_count": 527,
+    "forks_count": 133,
     "topics": [
       "deepseek-harness"
     ],
     "archived": false,
     "fork": false,
     "created_at": "2026-10-22T06:42:14Z",
-    "pushed_at": "2026-12-05T08:12:29Z",
+    "pushed_at": "2026-12-06T08:54:01Z",
     "license": "GPL-3.0"
   },
   {
@@ -163,7 +163,7 @@
     "html_url": "https://github.com/sshkeda/minecraft-server-on-orange-cloud",
     "description": "Run a Minecraft Java server entirely on Cloudflare. Sleeps when nobody's playing.",
     "language": "TypeScript",
-    "stargazers_count": 451,
+    "stargazers_count": 453,
     "forks_count": 9,
     "topics": [
       "bun",
@@ -189,7 +189,7 @@
     "html_url": "https://github.com/Kiterlin/anti-defensive-writing",
     "description": "Codex skill for removing defensive writing and strengthening prose.",
     "language": "PowerShell",
-    "stargazers_count": 2571,
+    "stargazers_count": 2578,
     "forks_count": 92,
     "topics": [
       "academic-writing",
@@ -224,13 +224,13 @@
     "html_url": "https://github.com/Crosstalk-Solutions/project-nomad",
     "description": "Project NOMAD is an offline-first knowledge and education server. Wikipedia, thousands of books, courses, maps, and optional local AI, all running on hardware you own with no internet required.",
     "language": "TypeScript",
-    "stargazers_count": 44959,
-    "forks_count": 4645,
+    "stargazers_count": 45000,
+    "forks_count": 4647,
     "topics": [],
     "archived": false,
     "fork": false,
     "created_at": "2025-06-24T15:35:01Z",
-    "pushed_at": "2026-12-04T11:05:06Z",
+    "pushed_at": "2026-12-05T17:31:05Z",
     "license": "Apache-2.0"
   },
   {
@@ -255,7 +255,7 @@
     "html_url": "https://github.com/LBEILC/RhineLabUI",
     "description": "Rhine Lab archive interface built with TypeScript and Three.js",
     "language": "TypeScript",
-    "stargazers_count": 981,
+    "stargazers_count": 982,
     "forks_count": 128,
     "topics": [],
     "archived": false,
@@ -269,8 +269,8 @@
     "html_url": "https://github.com/hugohe3/ppt-master",
     "description": "AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. · by Hugo He",
     "language": "Python",
-    "stargazers_count": 82500,
-    "forks_count": 6394,
+    "stargazers_count": 82702,
+    "forks_count": 6412,
     "topics": [
       "ai-agent",
       "aippt",
@@ -286,7 +286,7 @@
     "archived": false,
     "fork": false,
     "created_at": "2025-12-10T06:54:33Z",
-    "pushed_at": "2026-12-04T19:19:40Z",
+    "pushed_at": "2026-12-06T02:06:00Z",
     "license": "MIT"
   },
   {
@@ -294,13 +294,13 @@
     "html_url": "https://github.com/HaoZai000/NexioSchedule",
     "description": null,
     "language": "Kotlin",
-    "stargazers_count": 242,
+    "stargazers_count": 243,
     "forks_count": 36,
     "topics": [],
     "archived": false,
     "fork": false,
     "created_at": "2026-07-12T07:30:55Z",
-    "pushed_at": "2026-12-02T16:35:38Z",
+    "pushed_at": "2026-12-06T06:14:32Z",
     "license": "AGPL-3.0"
   },
   {
@@ -336,8 +336,8 @@
     "html_url": "https://github.com/verl-project/verl",
     "description": "verl/HybridFlow: A Flexible and Efficient RL Post-Training Framework ",
     "language": "Python",
-    "stargazers_count": 24464,
-    "forks_count": 5024,
+    "stargazers_count": 24469,
+    "forks_count": 5029,
     "topics": [],
     "archived": false,
     "fork": false,
@@ -350,8 +350,8 @@
     "html_url": "https://github.com/eternity4719/HowToLiveBetter",
     "description": "高性价比人生指南: 长寿防病、急救、省钱理财、法律红线、失业与工伤、医保社保、恋爱婚育、怀孕育儿、创业与做平台合规、出国与技能。每条写明成本、收益、证据等级和原始出处，只引期刊论文与官方文件。",
     "language": "HTML",
-    "stargazers_count": 78512,
-    "forks_count": 6947,
+    "stargazers_count": 78569,
+    "forks_count": 6956,
     "topics": [],
     "archived": false,
     "fork": false,
@@ -364,8 +364,8 @@
     "html_url": "https://github.com/PC2005-cloud/dsh-pet",
     "description": "DSH 桌面宠物：一行命令装好即用的透明动画小桌宠，支持多开、大小位置随心配置；还内置 DIY 素材链，能用 AI 视频自造专属宠物",
     "language": "TypeScript",
-    "stargazers_count": 7037,
-    "forks_count": 663,
+    "stargazers_count": 7066,
+    "forks_count": 666,
     "topics": [
       "deepseek-harness",
       "desktop-pet",
@@ -383,8 +383,8 @@
     "html_url": "https://github.com/vladelaina/BongoCat",
     "description": "🩷 💘C × SDL3 × OpenGL — Three Mysterious Forces, United as One! Bong~ Bongocat!!!Don't be shy, Join Here🧸: https://discord.gg/vf8jqnattk",
     "language": "C",
-    "stargazers_count": 4262,
-    "forks_count": 118,
+    "stargazers_count": 4265,
+    "forks_count": 119,
     "topics": [
       "bongo-cat",
       "bongocat",
@@ -404,8 +404,8 @@
     "html_url": "https://github.com/cwuom/NeriPlayer",
     "description": "A native Android audio player that combines multi-source streaming, local control, rich lyrics, and self-hosted sync. / ✨ 一个把多源在线播放、本地管理、歌词体验和自建同步做进原生 Android 的音频播放器 🎵",
     "language": "Kotlin",
-    "stargazers_count": 4733,
-    "forks_count": 193,
+    "stargazers_count": 4748,
+    "forks_count": 192,
     "topics": [
       "android",
       "equalizer",
@@ -428,7 +428,7 @@
     "archived": false,
     "fork": false,
     "created_at": "2025-08-08T15:57:42Z",
-    "pushed_at": "2026-12-05T10:55:42Z",
+    "pushed_at": "2026-12-06T09:38:32Z",
     "license": "GPL-3.0"
   },
   {
@@ -436,13 +436,13 @@
     "html_url": "https://github.com/Kami958/WhoShitsonMyC",
     "description": "磁盘空间变化对比轻量小工具；A lightweight disk space change comparison tool. ",
     "language": "Python",
-    "stargazers_count": 1355,
+    "stargazers_count": 1359,
     "forks_count": 52,
     "topics": [],
     "archived": false,
     "fork": false,
     "created_at": "2026-07-11T15:39:30Z",
-    "pushed_at": "2026-11-16T03:11:17Z",
+    "pushed_at": "2026-12-05T16:37:49Z",
     "license": "GPL-3.0"
   },
   {
@@ -450,7 +450,7 @@
     "html_url": "https://github.com/zhu1090093659/dsh-web",
     "description": "DeepSeek Harness (DSH) Web 插件聚合生态 · 万物皆插件，通过创意工坊分发｜｜DeepSeek Harness (DSH) Web Plugin Aggregation Ecosystem · Everything is a plugin, distributed via the Creative Workshop",
     "language": "TypeScript",
-    "stargazers_count": 10741,
+    "stargazers_count": 10749,
     "forks_count": 657,
     "topics": [
       "cordis",
@@ -463,7 +463,7 @@
     "archived": false,
     "fork": false,
     "created_at": "2026-08-12T05:15:20Z",
-    "pushed_at": "2026-12-04T02:13:22Z",
+    "pushed_at": "2026-12-06T10:13:02Z",
     "license": "Apache-2.0"
   },
   {
@@ -472,7 +472,7 @@
     "description": "Awesome DeepSeek Harness (DSH) Plugin",
     "language": "HTML",
     "stargazers_count": 202,
-    "forks_count": 194,
+    "forks_count": 196,
     "topics": [
       "awesome",
       "awesome-list",
@@ -483,7 +483,7 @@
     "archived": false,
     "fork": false,
     "created_at": "2026-08-14T09:35:25Z",
-    "pushed_at": "2026-12-05T07:43:08Z",
+    "pushed_at": "2026-12-06T07:28:43Z",
     "license": "CC0-1.0"
   },
   {
@@ -491,7 +491,7 @@
     "html_url": "https://github.com/libukai/awesome-deepseek-harness",
     "description": "DeepSeek Harness 终极指南：快速入门、资源推荐、精选插件与实用工具 ｜The Ultimate Guide to DeepSeek Harness: QuickStart, Resources, Plugins&Toolkit",
     "language": null,
-    "stargazers_count": 392,
+    "stargazers_count": 393,
     "forks_count": 94,
     "topics": [
       "agent",
@@ -515,8 +515,8 @@
     "html_url": "https://github.com/anywhere-labs/dsh-desktop",
     "description": "为 DeepSeek Harness (DSH) 插件生态打造的现代化桌面端解决方案。万物皆「插件」，桌面本身也是「插件」。",
     "language": "TypeScript",
-    "stargazers_count": 37322,
-    "forks_count": 1684,
+    "stargazers_count": 37352,
+    "forks_count": 1683,
     "topics": [
       "cordis",
       "cordis-plugin",
@@ -530,7 +530,7 @@
     "archived": false,
     "fork": false,
     "created_at": "2026-08-13T16:30:50Z",
-    "pushed_at": "2026-12-04T10:20:36Z",
+    "pushed_at": "2026-12-06T01:38:11Z",
     "license": "MIT"
   },
   {
@@ -538,7 +538,7 @@
     "html_url": "https://github.com/esengine/DeepSeek-Reasonix",
     "description": "A reliable coding agent for complex software engineering tasks.",
     "language": "Go",
-    "stargazers_count": 36021,
+    "stargazers_count": 36016,
     "forks_count": 2647,
     "topics": [
       "agent",
@@ -572,7 +572,7 @@
     "description": "Make any agent harness multimodal-native.",
     "language": "Python",
     "stargazers_count": 3231,
-    "forks_count": 234,
+    "forks_count": 235,
     "topics": [],
     "archived": false,
     "fork": false,
@@ -599,7 +599,7 @@
     "archived": false,
     "fork": false,
     "created_at": "2026-05-21T05:43:32Z",
-    "pushed_at": "2026-10-06T15:26:13Z",
+    "pushed_at": "2026-12-06T09:32:27Z",
     "license": "MIT"
   },
   {
@@ -607,8 +607,8 @@
     "html_url": "https://github.com/microsoft/playwright-mcp",
     "description": "Playwright MCP server",
     "language": "TypeScript",
-    "stargazers_count": 40549,
-    "forks_count": 3538,
+    "stargazers_count": 40591,
+    "forks_count": 3543,
     "topics": [
       "mcp",
       "playwright"
@@ -624,7 +624,7 @@
     "html_url": "https://github.com/aakk007/RogueCleaner",
     "description": "流氓软件克星：扫描和清理 Windows 流氓右键菜单、自启动、计划任务、服务、浏览器插件和文件关联残留",
     "language": "C#",
-    "stargazers_count": 1312,
+    "stargazers_count": 1316,
     "forks_count": 73,
     "topics": [],
     "archived": false,
@@ -638,8 +638,8 @@
     "html_url": "https://github.com/emilkowalski/skills",
     "description": "Skills for Designers and Engineers.",
     "language": "Markdown",
-    "stargazers_count": 62870,
-    "forks_count": 3783,
+    "stargazers_count": 63125,
+    "forks_count": 3803,
     "topics": [
       "agent-skills",
       "animation",
@@ -659,8 +659,8 @@
     "html_url": "https://github.com/ruanyf/weekly",
     "description": "科技爱好者周刊，每周五发布",
     "language": null,
-    "stargazers_count": 109319,
-    "forks_count": 4607,
+    "stargazers_count": 109382,
+    "forks_count": 4609,
     "topics": [],
     "archived": false,
     "fork": false,
@@ -673,7 +673,7 @@
     "html_url": "https://github.com/openschoolcn/zfn_api",
     "description": "新正方教务系统API",
     "language": "Python",
-    "stargazers_count": 279,
+    "stargazers_count": 280,
     "forks_count": 35,
     "topics": [],
     "archived": false,
@@ -687,8 +687,8 @@
     "html_url": "https://github.com/AlkaidLab/foundation-sunshine",
     "description": "Sunshine fork: an enhanced sunshine, a self-hosted game streaming host for Moonlight with HDR10/HDR Vivid, virtual displays, advanced audio, optimized encoders, and a modern control panel.",
     "language": "C++",
-    "stargazers_count": 8764,
-    "forks_count": 272,
+    "stargazers_count": 8839,
+    "forks_count": 271,
     "topics": [
       "amf",
       "cloudgaming",
@@ -711,7 +711,7 @@
     "archived": false,
     "fork": false,
     "created_at": "2023-02-06T03:27:06Z",
-    "pushed_at": "2026-12-05T11:07:41Z",
+    "pushed_at": "2026-12-06T09:52:53Z",
     "license": "GPL-3.0"
   },
   {
@@ -719,7 +719,7 @@
     "html_url": "https://github.com/breeze-project-org/Breeze",
     "description": "使用flutter构建的漫画阅读器，通过插件提供漫画支持。",
     "language": "Dart",
-    "stargazers_count": 3249,
+    "stargazers_count": 3259,
     "forks_count": 95,
     "topics": [
       "android",
@@ -732,7 +732,7 @@
     "archived": false,
     "fork": false,
     "created_at": "2024-10-03T14:20:24Z",
-    "pushed_at": "2026-12-04T16:06:37Z",
+    "pushed_at": "2026-12-06T05:43:26Z",
     "license": "MPL-2.0"
   },
   {
@@ -740,8 +740,8 @@
     "html_url": "https://github.com/openRin/Rin",
     "description": "🌸Publish faster with an edge-native blog powered by Cloudflare Workers, D1, and R2",
     "language": "TypeScript",
-    "stargazers_count": 3164,
-    "forks_count": 2586,
+    "stargazers_count": 3165,
+    "forks_count": 2587,
     "topics": [
       "blog",
       "bun",
@@ -763,8 +763,8 @@
     "html_url": "https://github.com/motiondivision/motion",
     "description": "A modern animation library for React and JavaScript",
     "language": "TypeScript",
-    "stargazers_count": 36102,
-    "forks_count": 1678,
+    "stargazers_count": 36127,
+    "forks_count": 1680,
     "topics": [
       "animation",
       "animation-js",
@@ -784,8 +784,8 @@
     "html_url": "https://github.com/awesome-opencode/awesome-opencode",
     "description": "A curated list of awesome plugins, themes, agents, projects, and resources for https://opencode.ai",
     "language": "JavaScript",
-    "stargazers_count": 11203,
-    "forks_count": 1185,
+    "stargazers_count": 11218,
+    "forks_count": 1190,
     "topics": [],
     "archived": false,
     "fork": false,
@@ -798,13 +798,13 @@
     "html_url": "https://github.com/anomalyco/opencode",
     "description": "The open source coding agent.",
     "language": "TypeScript",
-    "stargazers_count": 231164,
-    "forks_count": 31595,
+    "stargazers_count": 231327,
+    "forks_count": 31638,
     "topics": [],
     "archived": false,
     "fork": false,
     "created_at": "2025-04-30T20:08:00Z",
-    "pushed_at": "2026-12-05T11:54:31Z",
+    "pushed_at": "2026-12-06T11:49:56Z",
     "license": "MIT"
   },
   {
@@ -826,7 +826,7 @@
     "html_url": "https://github.com/zly2006/zhihu-plus-plus",
     "description": "Zhihu++ | 知乎++: Ad-free, low cost, AI powered zhihu android 3rd-party client. 去广告、占用低、AI大模型的新时代知乎安卓端体验",
     "language": "Kotlin",
-    "stargazers_count": 4722,
+    "stargazers_count": 4732,
     "forks_count": 244,
     "topics": [
       "android",
@@ -836,7 +836,7 @@
     "archived": false,
     "fork": false,
     "created_at": "2024-09-30T23:44:47Z",
-    "pushed_at": "2026-12-05T10:26:15Z",
+    "pushed_at": "2026-12-06T07:48:15Z",
     "license": "AGPL-3.0"
   },
   {
@@ -844,8 +844,8 @@
     "html_url": "https://github.com/obra/superpowers",
     "description": "An agentic skills framework & software development methodology that works.",
     "language": "Shell",
-    "stargazers_count": 333062,
-    "forks_count": 29852,
+    "stargazers_count": 333577,
+    "forks_count": 29913,
     "topics": [
       "ai",
       "brainstorming",
@@ -867,7 +867,7 @@
     "html_url": "https://github.com/niedev/RTranslator",
     "description": "Open source real-time translation app for Android that runs locally",
     "language": "Java",
-    "stargazers_count": 10759,
+    "stargazers_count": 10762,
     "forks_count": 979,
     "topics": [
       "android",
@@ -888,7 +888,7 @@
     "archived": false,
     "fork": false,
     "created_at": "2020-03-30T18:40:55Z",
-    "pushed_at": "2026-12-04T15:59:26Z",
+    "pushed_at": "2026-12-05T13:09:07Z",
     "license": "Apache-2.0"
   },
   {
@@ -896,7 +896,7 @@
     "html_url": "https://github.com/shinnpuru/VoiceTransl",
     "description": "VoiceTransl 聆译 是一站式离线AI视频字幕生成和翻译软件。功能包括视频下载，音频提取，听写打轴，字幕翻译，视频合成，字幕总结。",
     "language": "Python",
-    "stargazers_count": 1337,
+    "stargazers_count": 1336,
     "forks_count": 56,
     "topics": [],
     "archived": false,
@@ -910,7 +910,7 @@
     "html_url": "https://github.com/zclllyybb/lofisu-identity-engine",
     "description": "卖课，卖课，还是tmd卖课！",
     "language": null,
-    "stargazers_count": 475,
+    "stargazers_count": 477,
     "forks_count": 28,
     "topics": [
       "marketing"
@@ -926,8 +926,8 @@
     "html_url": "https://github.com/colbymchenry/codegraph",
     "description": "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% local",
     "language": "TypeScript",
-    "stargazers_count": 79583,
-    "forks_count": 5322,
+    "stargazers_count": 79630,
+    "forks_count": 5327,
     "topics": [],
     "archived": false,
     "fork": false,
@@ -940,8 +940,8 @@
     "html_url": "https://github.com/hardikpandya/stop-slop",
     "description": "A skill file for removing AI tells from prose",
     "language": null,
-    "stargazers_count": 19438,
-    "forks_count": 1435,
+    "stargazers_count": 19449,
+    "forks_count": 1439,
     "topics": [],
     "archived": false,
     "fork": false,
@@ -954,8 +954,8 @@
     "html_url": "https://github.com/Leonxlnx/taste-skill",
     "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
     "language": "JavaScript",
-    "stargazers_count": 125773,
-    "forks_count": 8520,
+    "stargazers_count": 126208,
+    "forks_count": 8566,
     "topics": [
       "agent-skills",
       "ai-agents",
@@ -980,7 +980,7 @@
     "html_url": "https://github.com/drfccv/mcp-server-12306",
     "description": "12306 MCP Server​​ 是一个基于 ​​Model Context Protocol (MCP)​​ 的高性能火车票查询后端系统。它通过标准化接口提供官方 12306 的实时数据服务，包括余票查询、车站信息、列车经停站、中转换乘方案等核心功能。",
     "language": "Python",
-    "stargazers_count": 428,
+    "stargazers_count": 429,
     "forks_count": 60,
     "topics": [
       "12306",
@@ -1036,8 +1036,8 @@
     "html_url": "https://github.com/harry0703/MoneyPrinterTurbo",
     "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
     "language": "Python",
-    "stargazers_count": 147625,
-    "forks_count": 23845,
+    "stargazers_count": 147783,
+    "forks_count": 23877,
     "topics": [
       "ai-video-generator",
       "content-creation",
@@ -1065,8 +1065,8 @@
     "html_url": "https://github.com/Open-LLM-VTuber/Open-LLM-VTuber",
     "description": "Talk to any LLM with hands-free voice interaction, voice interruption, and Live2D avatar running locally across platforms",
     "language": "Python",
-    "stargazers_count": 15160,
-    "forks_count": 1857,
+    "stargazers_count": 15169,
+    "forks_count": 1860,
     "topics": [
       "ai",
       "ai-companion",
@@ -1104,13 +1104,13 @@
     "html_url": "https://github.com/mattpocock/skills",
     "description": "Skills for Real Engineers. Straight from my .agents directory.",
     "language": "Shell",
-    "stargazers_count": 339991,
-    "forks_count": 28799,
+    "stargazers_count": 340882,
+    "forks_count": 28923,
     "topics": [],
     "archived": false,
     "fork": false,
     "created_at": "2026-02-03T11:15:53Z",
-    "pushed_at": "2026-12-05T07:40:49Z",
+    "pushed_at": "2026-12-05T12:05:08Z",
     "license": "MIT"
   },
   {
@@ -1118,7 +1118,7 @@
     "html_url": "https://github.com/AccumulateMore/CV",
     "description": "✅（已完结）超级全面的 深度学习 笔记【土堆 Pytorch】【李沐 动手学深度学习】【吴恩达 深度学习】【大飞 大模型Agent】",
     "language": "Jupyter Notebook",
-    "stargazers_count": 24402,
+    "stargazers_count": 24405,
     "forks_count": 2675,
     "topics": [
       "agent",
@@ -1149,8 +1149,8 @@
     "html_url": "https://github.com/ahujasid/mcp-for-blender",
     "description": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
     "language": "Python",
-    "stargazers_count": 37341,
-    "forks_count": 3444,
+    "stargazers_count": 37516,
+    "forks_count": 3458,
     "topics": [
       "3d-modeling",
       "ai",
@@ -1175,7 +1175,7 @@
     "html_url": "https://github.com/ayangweb/Awesome-BongoCat",
     "description": "🚀 汇聚优质的第三方 BongoCat 模型！",
     "language": null,
-    "stargazers_count": 2277,
+    "stargazers_count": 2279,
     "forks_count": 269,
     "topics": [
       "awesome-bongo-cat",
@@ -1194,8 +1194,8 @@
     "html_url": "https://github.com/Ruben2776/PicView",
     "description": "Fast, free and customizable picture viewer",
     "language": "C#",
-    "stargazers_count": 3864,
-    "forks_count": 221,
+    "stargazers_count": 3866,
+    "forks_count": 222,
     "topics": [
       "avalonia",
       "batch-processing",
@@ -1218,7 +1218,7 @@
     "archived": false,
     "fork": false,
     "created_at": "2017-01-23T08:52:18Z",
-    "pushed_at": "2026-12-05T10:03:27Z",
+    "pushed_at": "2026-12-06T11:44:27Z",
     "license": "NOASSERTION"
   },
   {
@@ -1226,7 +1226,7 @@
     "html_url": "https://github.com/codewhale-hq/Codewhale",
     "description": "Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandboxing, and session receipts.",
     "language": "Rust",
-    "stargazers_count": 41211,
+    "stargazers_count": 41217,
     "forks_count": 3588,
     "topics": [
       "agent-client-protocol",
@@ -1251,7 +1251,7 @@
     "archived": false,
     "fork": false,
     "created_at": "2026-01-19T18:21:01Z",
-    "pushed_at": "2026-12-05T10:02:56Z",
+    "pushed_at": "2026-12-06T11:30:26Z",
     "license": "MIT"
   },
   {
@@ -1259,7 +1259,7 @@
     "html_url": "https://github.com/Flow-Launcher/Flow.Launcher",
     "description": ":mag: Quick file search & app launcher for Windows with community-made plugins",
     "language": "C#",
-    "stargazers_count": 16178,
+    "stargazers_count": 16192,
     "forks_count": 702,
     "topics": [
       "alfred",
@@ -1293,8 +1293,8 @@
     "html_url": "https://github.com/linshenkx/prompt-optimizer",
     "description": "An AI prompt optimizer for writing better prompts and getting better AI results.",
     "language": "TypeScript",
-    "stargazers_count": 43179,
-    "forks_count": 4846,
+    "stargazers_count": 43222,
+    "forks_count": 4849,
     "topics": [
       "ai-prompts",
       "ai-tools",
@@ -1318,8 +1318,8 @@
     "html_url": "https://github.com/nexu-io/open-design",
     "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
     "language": "TypeScript",
-    "stargazers_count": 111108,
-    "forks_count": 12513,
+    "stargazers_count": 111232,
+    "forks_count": 12530,
     "topics": [
       "agent-skills",
       "ai-design",
@@ -1345,7 +1345,7 @@
     "archived": false,
     "fork": false,
     "created_at": "2026-04-28T04:25:20Z",
-    "pushed_at": "2026-12-05T01:09:20Z",
+    "pushed_at": "2026-12-06T06:18:04Z",
     "license": "Apache-2.0"
   },
   {
@@ -1353,8 +1353,8 @@
     "html_url": "https://github.com/AAswordman/Operit",
     "description": "The most powerful AI agent and AI chat software on Android/Operit是一款Android上能力最为强大、发展最久的AI Agent",
     "language": "Kotlin",
-    "stargazers_count": 10024,
-    "forks_count": 897,
+    "stargazers_count": 10041,
+    "forks_count": 898,
     "topics": [
       "agent",
       "ai",
@@ -1377,7 +1377,7 @@
     "html_url": "https://github.com/victorchen96/deepseek_v4_rolepaly_instruct",
     "description": "对于DeepSeek-V4角色扮演的特殊控制指令的说明",
     "language": "Python",
-    "stargazers_count": 2341,
+    "stargazers_count": 2339,
     "forks_count": 115,
     "topics": [],
     "archived": false,
@@ -1391,8 +1391,8 @@
     "html_url": "https://github.com/code-yeongyu/oh-my-openagent",
     "description": "OmO: Just type \"mass ulw\" keyword with your prompt. Now you are the master of graph engineering.",
     "language": "TypeScript",
-    "stargazers_count": 71329,
-    "forks_count": 5942,
+    "stargazers_count": 71335,
+    "forks_count": 5939,
     "topics": [
       "ai",
       "ai-agents",
@@ -1413,7 +1413,7 @@
     "archived": false,
     "fork": false,
     "created_at": "2025-12-03T01:40:05Z",
-    "pushed_at": "2026-12-05T11:55:32Z",
+    "pushed_at": "2026-12-06T11:44:12Z",
     "license": "NOASSERTION"
   },
   {
@@ -1449,8 +1449,8 @@
     "html_url": "https://github.com/AstrBotDevs/AstrBot",
     "description": "AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature, and can be your openclaw alternative. ✨",
     "language": "Python",
-    "stargazers_count": 47966,
-    "forks_count": 3749,
+    "stargazers_count": 48013,
+    "forks_count": 3755,
     "topics": [
       "agent",
       "ai",
@@ -1473,7 +1473,7 @@
     "archived": false,
     "fork": false,
     "created_at": "2022-12-08T13:27:46Z",
-    "pushed_at": "2026-12-05T07:04:05Z",
+    "pushed_at": "2026-12-06T10:34:24Z",
     "license": "AGPL-3.0"
   },
   {
@@ -1537,7 +1537,7 @@
     "html_url": "https://github.com/powerfullz/override-rules",
     "description": "powerfullz 的 Mihomo/SubStore 脚本和覆写规则。",
     "language": "TypeScript",
-    "stargazers_count": 652,
+    "stargazers_count": 654,
     "forks_count": 136,
     "topics": [],
     "archived": false,
@@ -1551,8 +1551,8 @@
     "html_url": "https://github.com/thedjchi/Shizuku",
     "description": "Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.",
     "language": "Kotlin",
-    "stargazers_count": 7225,
-    "forks_count": 246,
+    "stargazers_count": 7247,
+    "forks_count": 248,
     "topics": [],
     "archived": false,
     "fork": true,
@@ -1565,8 +1565,8 @@
     "html_url": "https://github.com/Lin-arm/GKD_subscription",
     "description": "用于安卓 GKD 的第三方订阅规则 (👻Fork版)",
     "language": "TypeScript",
-    "stargazers_count": 7969,
-    "forks_count": 249,
+    "stargazers_count": 7997,
+    "forks_count": 250,
     "topics": [
       "ad",
       "gkd",
@@ -1576,7 +1576,7 @@
     "archived": false,
     "fork": false,
     "created_at": "2025-11-15T03:15:04Z",
-    "pushed_at": "2026-12-05T07:17:44Z",
+    "pushed_at": "2026-12-06T00:20:59Z",
     "license": null
   },
   {
@@ -1602,8 +1602,8 @@
     "html_url": "https://github.com/ayangweb/BongoCat",
     "description": "🐱 BongoCat — A cross-platform interactive desktop pet that brings fun to your desktop!",
     "language": "Rust",
-    "stargazers_count": 25049,
-    "forks_count": 1261,
+    "stargazers_count": 25075,
+    "forks_count": 1263,
     "topics": [
       "bongo-cat",
       "bongocat",
@@ -1645,7 +1645,7 @@
     "description": "🐳 Meting API 的容器化",
     "language": "JavaScript",
     "stargazers_count": 171,
-    "forks_count": 483,
+    "forks_count": 484,
     "topics": [
       "api",
       "docker",
@@ -1662,7 +1662,7 @@
     "html_url": "https://github.com/zyddnys/manga-image-translator",
     "description": "Translate manga/image 一键翻译各类图片内文字 https://cotrans.touhou.ai/ https://greasyfork.org/en/scripts/437569-cotrans-manga-image-translator-regular-edition",
     "language": "Python",
-    "stargazers_count": 10722,
+    "stargazers_count": 10731,
     "forks_count": 1097,
     "topics": [
       "anime",
@@ -1712,7 +1712,7 @@
     "html_url": "https://github.com/lxgw/LxgwZhenKai",
     "description": "霞鹜臻楷：基于「霞鹜文楷」衍生，前期手动加粗调整字形，后期由 AI 生成字形辅助补字的开源中文字体。A bolder weight, AI-assisted font derived from LXGW Wenkai.",
     "language": null,
-    "stargazers_count": 960,
+    "stargazers_count": 962,
     "forks_count": 12,
     "topics": [
       "chinese-simplified",
@@ -1730,7 +1730,7 @@
     "html_url": "https://github.com/AnYiEE/touhou-mystia-izakaya-assistant",
     "description": "为游戏《东方夜雀食堂》所打造的辅助工具，提供顾客图鉴（包括羁绊奖励和符卡效果查询）、搭配稀客和普客的料理套餐，以及料理（食谱）、酒水、食材、厨具、摆件、衣服、伙伴、货币、道具、唱片、垂钓收藏和徽章查询等功能，旨在为玩家的游玩过程提供帮助。",
     "language": "TypeScript",
-    "stargazers_count": 205,
+    "stargazers_count": 206,
     "forks_count": 8,
     "topics": [
       "mystia-izakaya",
@@ -1780,7 +1780,7 @@
     "html_url": "https://github.com/YumeYucca/YumeBox",
     "description": "これはとあるア-ティフアクトを巡る、ひとつの誓いの物語",
     "language": "C#",
-    "stargazers_count": 1061,
+    "stargazers_count": 1062,
     "forks_count": 57,
     "topics": [
       "9-nine-arteisia",
@@ -1800,8 +1800,8 @@
     "html_url": "https://github.com/Anionex/banana-slides",
     "description": "一站式原生AI PPT生成应用，几分钟内生成一套幻灯片; 支持上传任意模板图片，上传任意素材&智能解析，一句话/大纲/页面描述自动生成PPT，口头修改指定区域、一键导出可编辑ppt、视频等 - An AI-native slides generator based on nano banana/gpt-image🏞️",
     "language": "Python",
-    "stargazers_count": 16148,
-    "forks_count": 1799,
+    "stargazers_count": 16150,
+    "forks_count": 1798,
     "topics": [
       "ai-ppt-maker",
       "ai-slide-builder",
@@ -1817,7 +1817,7 @@
     "archived": false,
     "fork": false,
     "created_at": "2025-11-29T17:37:26Z",
-    "pushed_at": "2026-12-02T04:35:12Z",
+    "pushed_at": "2026-12-06T08:33:04Z",
     "license": "AGPL-3.0"
   },
   {
@@ -1825,8 +1825,8 @@
     "html_url": "https://github.com/awesome-jellyfin/awesome-jellyfin",
     "description": "A Collection of Awesome Jellyfin Plugins, Themes, Guides and More!",
     "language": "Go Template",
-    "stargazers_count": 10064,
-    "forks_count": 396,
+    "stargazers_count": 10071,
+    "forks_count": 397,
     "topics": [
       "awesome",
       "awesome-list",
@@ -1843,8 +1843,8 @@
     "html_url": "https://github.com/the1812/Bilibili-Evolved",
     "description": "强大的哔哩哔哩增强脚本",
     "language": "TypeScript",
-    "stargazers_count": 31306,
-    "forks_count": 1846,
+    "stargazers_count": 31316,
+    "forks_count": 1848,
     "topics": [
       "bilibili",
       "tampermonkey",
@@ -1853,7 +1853,7 @@
     "archived": false,
     "fork": false,
     "created_at": "2018-07-16T07:48:06Z",
-    "pushed_at": "2026-12-05T08:17:34Z",
+    "pushed_at": "2026-12-06T08:41:57Z",
     "license": "NOASSERTION"
   },
   {
@@ -1861,7 +1861,7 @@
     "html_url": "https://github.com/donlon/cloudflare-error-page",
     "description": "✅Browser ❌Cloudflare ✅Host — Generator for customized Cloudflare error pages. (unofficial)",
     "language": "HTML",
-    "stargazers_count": 5858,
+    "stargazers_count": 5859,
     "forks_count": 287,
     "topics": [],
     "archived": false,
@@ -1881,7 +1881,7 @@
     "archived": false,
     "fork": false,
     "created_at": "2024-12-19T13:22:04Z",
-    "pushed_at": "2025-06-20T14:42:44Z",
+    "pushed_at": "2026-12-06T08:50:04Z",
     "license": "GPL-3.0"
   },
   {
@@ -1889,7 +1889,7 @@
     "html_url": "https://github.com/VermiIIi0n/fuckZHS",
     "description": "自动刷智慧树课程的脚本",
     "language": "Python",
-    "stargazers_count": 2828,
+    "stargazers_count": 2836,
     "forks_count": 251,
     "topics": [
       "automation",
@@ -1906,8 +1906,8 @@
     "html_url": "https://github.com/TapXWorld/ChinaTextbook",
     "description": "所有小初高、大学PDF教材。",
     "language": null,
-    "stargazers_count": 85537,
-    "forks_count": 19460,
+    "stargazers_count": 85589,
+    "forks_count": 19470,
     "topics": [],
     "archived": false,
     "fork": false,
@@ -1997,7 +1997,7 @@
     "html_url": "https://github.com/hooke007/mpv_PlayKit",
     "description": "🔄 mpv player 播放器折腾记录 Windows conf | 中文注释配置 汉化文档 快速帮助入门 | mpv-lazy 懒人包 Win11 x64 config | 着色器 shader 滤镜 filter 整合方案",
     "language": "GLSL",
-    "stargazers_count": 7870,
+    "stargazers_count": 7876,
     "forks_count": 240,
     "topics": [
       "mpv",
@@ -2010,7 +2010,7 @@
     "archived": false,
     "fork": false,
     "created_at": "2020-05-07T06:53:02Z",
-    "pushed_at": "2026-12-04T22:47:09Z",
+    "pushed_at": "2026-12-05T16:20:16Z",
     "license": "NOASSERTION"
   },
   {
@@ -2018,8 +2018,8 @@
     "html_url": "https://github.com/rustdesk/rustdesk",
     "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
     "language": "Rust",
-    "stargazers_count": 133312,
-    "forks_count": 21730,
+    "stargazers_count": 133481,
+    "forks_count": 21777,
     "topics": [
       "android",
       "anydesk",
@@ -2044,7 +2044,7 @@
     "archived": false,
     "fork": false,
     "created_at": "2020-09-28T15:36:08Z",
-    "pushed_at": "2026-12-05T08:22:07Z",
+    "pushed_at": "2026-12-06T08:56:22Z",
     "license": "AGPL-3.0"
   },
   {
@@ -2052,8 +2052,8 @@
     "html_url": "https://github.com/0voice/introduce_c-cpp_manual",
     "description": "一个收集C/C++新手学习的入门项目，整理收纳开发者开源的小项目、工具、框架、游戏等，视频，书籍，面试题/算法题，技术文章。",
     "language": "C++",
-    "stargazers_count": 8347,
-    "forks_count": 933,
+    "stargazers_count": 8349,
+    "forks_count": 934,
     "topics": [],
     "archived": false,
     "fork": false,
@@ -2066,7 +2066,7 @@
     "html_url": "https://github.com/hymbz/ComicReadScript",
     "description": "为漫画站增加双页阅读模式及优化使用体验。",
     "language": "JavaScript",
-    "stargazers_count": 1307,
+    "stargazers_count": 1308,
     "forks_count": 57,
     "topics": [
       "comics",
@@ -2085,7 +2085,7 @@
     "html_url": "https://github.com/vicinaehq/vicinae",
     "description": "A focused launcher for your desktop - native, fast, extensible",
     "language": "C++",
-    "stargazers_count": 10817,
+    "stargazers_count": 10832,
     "forks_count": 367,
     "topics": [
       "app-launcher",
@@ -2103,7 +2103,7 @@
     "archived": false,
     "fork": false,
     "created_at": "2025-07-28T03:49:03Z",
-    "pushed_at": "2026-12-02T05:32:41Z",
+    "pushed_at": "2026-12-06T10:55:31Z",
     "license": "GPL-3.0"
   },
   {
@@ -2111,13 +2111,13 @@
     "html_url": "https://github.com/Cute-Dress/Dress",
     "description": "好耶 是女装 | 备份·接受PR",
     "language": "Python",
-    "stargazers_count": 3478,
-    "forks_count": 486,
+    "stargazers_count": 3485,
+    "forks_count": 487,
     "topics": [],
     "archived": false,
     "fork": false,
     "created_at": "2023-01-28T06:03:31Z",
-    "pushed_at": "2026-12-03T10:53:35Z",
+    "pushed_at": "2026-12-06T08:14:57Z",
     "license": "NOASSERTION"
   },
   {
@@ -2126,7 +2126,7 @@
     "description": "🔍 导出并模糊搜索 Telegram 聊天记录 | Export and fuzzy search your Telegram chat history",
     "language": "TypeScript",
     "stargazers_count": 4162,
-    "forks_count": 278,
+    "forks_count": 279,
     "topics": [
       "ai",
       "ai-agent",
@@ -2138,7 +2138,7 @@
     "archived": false,
     "fork": false,
     "created_at": "2025-02-08T10:09:02Z",
-    "pushed_at": "2026-12-05T10:00:55Z",
+    "pushed_at": "2026-12-05T15:51:04Z",
     "license": "AGPL-3.0"
   },
   {
@@ -2146,8 +2146,8 @@
     "html_url": "https://github.com/microsoft/AI-For-Beginners",
     "description": "12 Weeks, 24 Lessons, AI for All!",
     "language": "Jupyter Notebook",
-    "stargazers_count": 71571,
-    "forks_count": 13987,
+    "stargazers_count": 71608,
+    "forks_count": 13997,
     "topics": [
       "ai",
       "artificial-intelligence",
@@ -2171,8 +2171,8 @@
     "html_url": "https://github.com/SchneeHertz/exhentai-manga-manager",
     "description": "ExHentai本地漫画标签管理阅读应用,  ExHentai local manga tag-manager and reader",
     "language": "Vue",
-    "stargazers_count": 1856,
-    "forks_count": 62,
+    "stargazers_count": 1857,
+    "forks_count": 63,
     "topics": [
       "e-hentai",
       "ehentai",
@@ -2222,8 +2222,8 @@
     "html_url": "https://github.com/CyC2018/CS-Notes",
     "description": ":books: 技术面试必备基础知识、Leetcode、计算机操作系统、计算机网络、系统设计",
     "language": "JavaScript",
-    "stargazers_count": 186661,
-    "forks_count": 50555,
+    "stargazers_count": 186665,
+    "forks_count": 50549,
     "topics": [
       "algorithm",
       "computer-science",
@@ -2245,8 +2245,8 @@
     "html_url": "https://github.com/fork-maintainers/iceraven-browser",
     "description": "Iceraven Browser",
     "language": "Kotlin",
-    "stargazers_count": 6620,
-    "forks_count": 306,
+    "stargazers_count": 6621,
+    "forks_count": 308,
     "topics": [],
     "archived": false,
     "fork": true,
@@ -2259,8 +2259,8 @@
     "html_url": "https://github.com/Gar-b-age/CookLikeHOC",
     "description": "🥢像老乡鸡🐔那样做饭。已添加2026年发布的《老乡鸡菜品溯源报告 2.0中新出现的菜品。主要部分于2024年完工，非老乡鸡官方仓库。文字来自《老乡鸡菜品溯源报告》，并做归纳、编辑与整理。CookLikeHOC.",
     "language": "JavaScript",
-    "stargazers_count": 24932,
-    "forks_count": 2394,
+    "stargazers_count": 24934,
+    "forks_count": 2393,
     "topics": [],
     "archived": false,
     "fork": false,
@@ -2294,8 +2294,8 @@
     "html_url": "https://github.com/heshengtao/super-agent-party",
     "description": "⭐ All-in-one AI companion! Super Agent Party = Self hosted neuro sama + openclaw! ⭐ 全能AI伴侣！超级智能体派对 = 自托管neuro sama + openclaw!",
     "language": "JavaScript",
-    "stargazers_count": 2864,
-    "forks_count": 305,
+    "stargazers_count": 2865,
+    "forks_count": 304,
     "topics": [
       "agent-skills",
       "ai-companion",
@@ -2340,8 +2340,8 @@
     "html_url": "https://github.com/moeru-ai/airi",
     "description": "💖🧸 Self hosted, you-owned Grok Companion, a container of souls of waifu, cyber livings to bring them into our worlds, wishing to achieve Neuro-sama's altitude. Capable of realtime voice chat, Minecraft, Factorio playing. Web / macOS / Windows supported.",
     "language": "TypeScript",
-    "stargazers_count": 52079,
-    "forks_count": 5251,
+    "stargazers_count": 52112,
+    "forks_count": 5256,
     "topics": [
       "ai-companion",
       "ai-vtuber",
@@ -2358,7 +2358,7 @@
     "archived": false,
     "fork": false,
     "created_at": "2024-12-01T16:33:36Z",
-    "pushed_at": "2026-12-05T09:54:07Z",
+    "pushed_at": "2026-12-06T11:52:47Z",
     "license": "MIT"
   },
   {
@@ -2366,7 +2366,7 @@
     "html_url": "https://github.com/PKUFlyingPig/cs-self-learning",
     "description": "计算机自学指南",
     "language": "HTML",
-    "stargazers_count": 76977,
+    "stargazers_count": 76984,
     "forks_count": 8039,
     "topics": [],
     "archived": false,
@@ -2380,8 +2380,8 @@
     "html_url": "https://github.com/subframe7536/maple-font",
     "description": "Maple Mono: Open source monospace font with round corner, ligatures and Nerd-Font icons for IDE and terminal, fine-grained customization options. 带连字和控制台图标的圆角等宽字体，中英文宽度完美2:1，细粒度的自定义选项",
     "language": "Python",
-    "stargazers_count": 30093,
-    "forks_count": 1239,
+    "stargazers_count": 30110,
+    "forks_count": 1244,
     "topics": [
       "coding-font",
       "font",
@@ -2420,8 +2420,8 @@
     "html_url": "https://github.com/EcoPasteHub/EcoPaste",
     "description": "🎉跨平台的剪贴板管理工具 | Cross-platform clipboard management tool",
     "language": "Rust",
-    "stargazers_count": 7662,
-    "forks_count": 418,
+    "stargazers_count": 7665,
+    "forks_count": 419,
     "topics": [
       "application",
       "clipboard",
@@ -2447,7 +2447,7 @@
     "html_url": "https://github.com/w4po/ExplorerTabUtility",
     "description": "🚀 Supercharge Windows 11's File Explorer: Auto-convert windows to tabs, duplicate tabs, reopen closed ones, and more!",
     "language": "C#",
-    "stargazers_count": 3069,
+    "stargazers_count": 3070,
     "forks_count": 113,
     "topics": [],
     "archived": false,
@@ -2461,7 +2461,7 @@
     "html_url": "https://github.com/keleus/BewlyCat",
     "description": "BewlyCat——基于BewlyBewly开发的Bilibili拓展",
     "language": "TypeScript",
-    "stargazers_count": 4815,
+    "stargazers_count": 4822,
     "forks_count": 197,
     "topics": [
       "bewlybewly",
@@ -2479,8 +2479,8 @@
     "html_url": "https://github.com/seerge/g-helper",
     "description": "Lightweight Armoury Crate alternative for Asus laptops with nearly the same functionality. Works with ROG Zephyrus, Flow, TUF, Strix, Scar, ProArt, Vivobook, Zenbook, Expertbook, ROG Ally, and more.",
     "language": "C#",
-    "stargazers_count": 16325,
-    "forks_count": 718,
+    "stargazers_count": 16335,
+    "forks_count": 719,
     "topics": [
       "ally",
       "amd",
@@ -2514,7 +2514,7 @@
     "html_url": "https://github.com/Ac-Wiki/Ac-Wiki",
     "description": "高等教育学社基础知识开源建设工程｜青年大学习",
     "language": "HTML",
-    "stargazers_count": 1941,
+    "stargazers_count": 1942,
     "forks_count": 110,
     "topics": [
       "ac-wiki",
@@ -2570,7 +2570,7 @@
     "html_url": "https://github.com/Pixeval/Pixeval",
     "description": "Wow. Yet another Pixiv client!",
     "language": "C#",
-    "stargazers_count": 3211,
+    "stargazers_count": 3212,
     "forks_count": 208,
     "topics": [
       "avalonia",
@@ -2605,7 +2605,7 @@
     "html_url": "https://github.com/MlgmXyysd/Xiaomi-BootLoader-Questionnaire",
     "description": "小米 BootLoader《解锁资格答题测试》更新记录",
     "language": null,
-    "stargazers_count": 4174,
+    "stargazers_count": 4171,
     "forks_count": 126,
     "topics": [
       "android",
@@ -2624,8 +2624,8 @@
     "html_url": "https://github.com/mihonapp/mihon",
     "description": "Free and open source manga reader for Android",
     "language": "Kotlin",
-    "stargazers_count": 25918,
-    "forks_count": 1915,
+    "stargazers_count": 25953,
+    "forks_count": 1918,
     "topics": [
       "android",
       "kotlin",
@@ -2640,7 +2640,7 @@
     "archived": false,
     "fork": false,
     "created_at": "2024-01-15T20:03:57Z",
-    "pushed_at": "2026-12-05T01:51:32Z",
+    "pushed_at": "2026-12-05T17:12:39Z",
     "license": "Apache-2.0"
   },
   {
@@ -2648,7 +2648,7 @@
     "html_url": "https://github.com/M2Team/NanaZip",
     "description": "The 7-Zip derivative intended for the modern Windows experience",
     "language": "C++",
-    "stargazers_count": 16553,
+    "stargazers_count": 16580,
     "forks_count": 440,
     "topics": [
       "cpp",
@@ -2671,7 +2671,7 @@
     "html_url": "https://github.com/yokoffing/Betterfox",
     "description": "Firefox user.js for optimal privacy and security. Your favorite browser, but better.",
     "language": "JavaScript",
-    "stargazers_count": 11020,
+    "stargazers_count": 11017,
     "forks_count": 261,
     "topics": [
       "anti-tracking",
@@ -2716,7 +2716,7 @@
     "html_url": "https://github.com/15dd/wenku8reader",
     "description": "第三方轻小说文库app",
     "language": "Kotlin",
-    "stargazers_count": 1788,
+    "stargazers_count": 1787,
     "forks_count": 31,
     "topics": [
       "android",
@@ -2742,7 +2742,7 @@
     "html_url": "https://github.com/LifeArchiveProject/BiliHistoryFrontend",
     "description": "获取b站历史记录，一键下载用户所有的视频，动态，收藏夹，找回14天内b站在屏幕上显示过的图片，生成详细的年度总结，自动化任务，下面链接是对应后端",
     "language": "Vue",
-    "stargazers_count": 509,
+    "stargazers_count": 511,
     "forks_count": 35,
     "topics": [],
     "archived": false,
@@ -2756,8 +2756,8 @@
     "html_url": "https://github.com/bggRGjQaUbCoE/PiliPlus",
     "description": "PiliPlus",
     "language": "Dart",
-    "stargazers_count": 21772,
-    "forks_count": 1787,
+    "stargazers_count": 21827,
+    "forks_count": 1800,
     "topics": [
       "android",
       "flutter",
@@ -2777,7 +2777,7 @@
     "html_url": "https://github.com/stratumauth/app",
     "description": "📱 Two-Factor Authentication (2FA) client for Android + Wear OS",
     "language": "C#",
-    "stargazers_count": 4656,
+    "stargazers_count": 4657,
     "forks_count": 287,
     "topics": [
       "2fa",
@@ -2809,8 +2809,8 @@
     "html_url": "https://github.com/521xueweihan/HelloGitHub",
     "description": ":octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub.",
     "language": "Python",
-    "stargazers_count": 193100,
-    "forks_count": 13470,
+    "stargazers_count": 193331,
+    "forks_count": 13478,
     "topics": [
       "awesome",
       "github",
@@ -2828,8 +2828,8 @@
     "html_url": "https://github.com/datawhalechina/llm-cookbook",
     "description": "面向开发者的 LLM 入门教程，吴恩达大模型系列课程中文版",
     "language": "Jupyter Notebook",
-    "stargazers_count": 24972,
-    "forks_count": 2996,
+    "stargazers_count": 24976,
+    "forks_count": 2997,
     "topics": [
       "cookbook",
       "llm"
@@ -2845,8 +2845,8 @@
     "html_url": "https://github.com/GitHubDaily/GitHubDaily",
     "description": "坚持分享 GitHub 上高质量、有趣实用的开源技术教程、开发者工具、编程网站、技术资讯。A list cool, interesting projects of GitHub.",
     "language": null,
-    "stargazers_count": 48632,
-    "forks_count": 4716,
+    "stargazers_count": 48640,
+    "forks_count": 4715,
     "topics": [
       "ai",
       "algorithms-and-data-structures",
@@ -2895,7 +2895,7 @@
     "html_url": "https://github.com/dudor/BookmarkHub",
     "description": "BookmarkHub , sync bookmarks across different browsers",
     "language": "TypeScript",
-    "stargazers_count": 2589,
+    "stargazers_count": 2590,
     "forks_count": 238,
     "topics": [
       "bookmarks",
@@ -2936,7 +2936,7 @@
     "html_url": "https://github.com/liseami/DeepRant",
     "description": "-游戏文字交流AI嘴强王者工具",
     "language": "Rust",
-    "stargazers_count": 1516,
+    "stargazers_count": 1517,
     "forks_count": 98,
     "topics": [],
     "archived": false,
@@ -2950,7 +2950,7 @@
     "html_url": "https://github.com/SakuraLLM/SakuraLLM",
     "description": "适配轻小说/Galgame的日中翻译大模型",
     "language": "Python",
-    "stargazers_count": 4887,
+    "stargazers_count": 4891,
     "forks_count": 121,
     "topics": [],
     "archived": false,
@@ -2964,8 +2964,8 @@
     "html_url": "https://github.com/PCL-Community/PCL-CE",
     "description": "PCL 社区版 由社区开发者维护与管理",
     "language": "C#",
-    "stargazers_count": 5248,
-    "forks_count": 507,
+    "stargazers_count": 5255,
+    "forks_count": 506,
     "topics": [
       "community-edition",
       "csharp",
@@ -2983,7 +2983,7 @@
     "archived": false,
     "fork": false,
     "created_at": "2024-04-14T07:18:54Z",
-    "pushed_at": "2026-12-05T09:20:20Z",
+    "pushed_at": "2026-12-06T11:39:27Z",
     "license": "Apache-2.0"
   },
   {
@@ -2991,8 +2991,8 @@
     "html_url": "https://github.com/MewX/light-novel-library_Wenku8_Android",
     "description": "轻小说文库 (Wenku8.com) 安卓版第三方公益App，始于2014年的初版Material Design风格、非盈利、Play Store上安装包最小的轻小说阅读器 (light novel reader)。目前网站的API由于被大量滥用，已更新成我自己架的 Cloudflare Worker API 中继节点，不然的话网站关闭API就全军覆没了。",
     "language": "Kotlin",
-    "stargazers_count": 3910,
-    "forks_count": 524,
+    "stargazers_count": 3922,
+    "forks_count": 527,
     "topics": [
       "2014-now",
       "android",
@@ -3013,7 +3013,7 @@
     "archived": false,
     "fork": false,
     "created_at": "2014-10-10T05:07:14Z",
-    "pushed_at": "2026-12-05T02:30:52Z",
+    "pushed_at": "2026-12-06T05:57:14Z",
     "license": "GPL-2.0"
   },
   {
@@ -3021,7 +3021,7 @@
     "html_url": "https://github.com/freeok/so-novel",
     "description": "小说下载｜网文下载 | 网络小说",
     "language": "Java",
-    "stargazers_count": 9241,
+    "stargazers_count": 9247,
     "forks_count": 781,
     "topics": [
       "cli",
@@ -3057,7 +3057,7 @@
     "html_url": "https://github.com/be5invis/Sarasa-Gothic",
     "description": "Sarasa Gothic / 更纱黑体 / 更紗黑體 / 更紗ゴシック / 사라사 고딕",
     "language": "JavaScript",
-    "stargazers_count": 13109,
+    "stargazers_count": 13112,
     "forks_count": 403,
     "topics": [
       "font",
@@ -3074,7 +3074,7 @@
     "html_url": "https://github.com/montaro2017/bili_novel_packer",
     "description": "轻小说打包器，采集哔哩轻小说网站(bilinovel.com linovelib.com)内容，打包成EPUB格式，支持封面、插图、目录，支持分卷合并。",
     "language": "Dart",
-    "stargazers_count": 801,
+    "stargazers_count": 800,
     "forks_count": 26,
     "topics": [
       "dart",
@@ -3094,7 +3094,7 @@
     "html_url": "https://github.com/TG-Twilight/AWAvenue-Ads-Rule",
     "description": "众多优秀广告规则的上游、开源社区中最棒的广告过滤器之一。适配AdGuard/Home/DNS、AdAway、hosts、Mosdns、ClashMeta、QuantumultX等主流广告拦截工具/代理工具。",
     "language": "Adblock Filter List",
-    "stargazers_count": 6965,
+    "stargazers_count": 6968,
     "forks_count": 178,
     "topics": [
       "adblock",
@@ -3145,7 +3145,7 @@
     "html_url": "https://github.com/WXRIW/Lyricify-App",
     "description": "Lyricify (/lɪ'rɪsəfaɪ/), a fantastic app to provide scroll lyrics for Spotify, Apple Music and other apps. 一款为 Spotify、Apple Music 等各种应用提供滚动歌词的软件。",
     "language": null,
-    "stargazers_count": 7443,
+    "stargazers_count": 7447,
     "forks_count": 129,
     "topics": [
       "all-platforms",
@@ -3190,7 +3190,7 @@
     "html_url": "https://github.com/217heidai/adblockfilters",
     "description": "去广告合并规则，每8个小时更新一次。",
     "language": "Python",
-    "stargazers_count": 7922,
+    "stargazers_count": 7924,
     "forks_count": 433,
     "topics": [
       "adblock",
@@ -3216,7 +3216,7 @@
     "archived": false,
     "fork": false,
     "created_at": "2022-05-19T06:58:44Z",
-    "pushed_at": "2026-12-05T06:59:58Z",
+    "pushed_at": "2026-12-06T06:50:43Z",
     "license": "GPL-3.0"
   },
   {
@@ -3224,8 +3224,8 @@
     "html_url": "https://github.com/iDvel/rime-ice",
     "description": "Rime 配置：雾凇拼音 | 长期维护的简体词库",
     "language": "Lua",
-    "stargazers_count": 20529,
-    "forks_count": 1207,
+    "stargazers_count": 20544,
+    "forks_count": 1206,
     "topics": [
       "rime",
       "rime-config",
@@ -3245,7 +3245,7 @@
     "html_url": "https://github.com/wushuo894/ani-rss",
     "description": "基于RSS自动追番、订阅、下载、刮削、洗版",
     "language": "Java",
-    "stargazers_count": 3610,
+    "stargazers_count": 3611,
     "forks_count": 204,
     "topics": [
       "ani-rss",
@@ -3262,7 +3262,7 @@
     "archived": false,
     "fork": false,
     "created_at": "2024-07-22T14:46:56Z",
-    "pushed_at": "2026-12-01T02:46:40Z",
+    "pushed_at": "2026-12-06T10:44:17Z",
     "license": "GPL-2.0"
   },
   {
@@ -3270,8 +3270,8 @@
     "html_url": "https://github.com/lxgw/LxgwWenKai",
     "description": "An open-source Chinese font derived from Fontworks' Klee One. 一款开源中文字体，基于 FONTWORKS 出品字体 Klee One 衍生。  ",
     "language": "Python",
-    "stargazers_count": 27381,
-    "forks_count": 668,
+    "stargazers_count": 27406,
+    "forks_count": 669,
     "topics": [
       "cjk",
       "font",
@@ -3302,8 +3302,8 @@
     "html_url": "https://github.com/mihomo-party-org/clash-party",
     "description": ":electron: Another Mihomo GUI. ",
     "language": "TypeScript",
-    "stargazers_count": 27459,
-    "forks_count": 2156,
+    "stargazers_count": 27472,
+    "forks_count": 2157,
     "topics": [
       "clash",
       "clash-meta",
@@ -3313,7 +3313,7 @@
     "archived": false,
     "fork": false,
     "created_at": "2024-08-02T00:38:23Z",
-    "pushed_at": "2026-12-05T06:07:16Z",
+    "pushed_at": "2026-12-06T04:46:52Z",
     "license": "GPL-3.0"
   },
   {
@@ -3321,7 +3321,7 @@
     "html_url": "https://github.com/qier222/YesPlayMusic",
     "description": "All your music, in one refined player. An open-source desktop music player for macOS, Windows, and Linux — with plugin support.",
     "language": "Dart",
-    "stargazers_count": 33898,
+    "stargazers_count": 33905,
     "forks_count": 4692,
     "topics": [
       "desktop-app",
@@ -3348,7 +3348,7 @@
     "archived": false,
     "fork": false,
     "created_at": "2020-10-09T10:04:21Z",
-    "pushed_at": "2026-12-05T05:36:43Z",
+    "pushed_at": "2026-12-06T08:53:52Z",
     "license": "GPL-3.0"
   },
   {
@@ -3356,13 +3356,13 @@
     "html_url": "https://github.com/HyPlayer/HyPlayer",
     "description": "仅供学习交流使用 | 第三方网易云音乐播放器 | A Netease Cloud Music Player",
     "language": "C#",
-    "stargazers_count": 1455,
+    "stargazers_count": 1456,
     "forks_count": 59,
     "topics": [],
     "archived": false,
     "fork": false,
     "created_at": "2021-02-14T16:08:16Z",
-    "pushed_at": "2026-12-05T03:17:40Z",
+    "pushed_at": "2026-12-06T02:44:47Z",
     "license": "GPL-3.0"
   },
   {
@@ -3370,8 +3370,8 @@
     "html_url": "https://github.com/MarSeventh/CloudFlare-ImgBed",
     "description": "🏖️ A serverless, open-source file hosting solution built on Cloudflare. Supports image hosting, secure file storage, and personal cloud drive capabilities.",
     "language": "JavaScript",
-    "stargazers_count": 7016,
-    "forks_count": 8973,
+    "stargazers_count": 7021,
+    "forks_count": 8977,
     "topics": [
       "asset-management",
       "cloud-native",
@@ -3399,8 +3399,8 @@
     "html_url": "https://github.com/libnyanpasu/clash-nyanpasu",
     "description": "Clash Nyanpasu～(∠・ω< )⌒☆​",
     "language": "Rust",
-    "stargazers_count": 13361,
-    "forks_count": 815,
+    "stargazers_count": 13366,
+    "forks_count": 813,
     "topics": [
       "clash",
       "clash-meta",
@@ -3417,7 +3417,7 @@
     "archived": false,
     "fork": false,
     "created_at": "2023-11-10T01:25:55Z",
-    "pushed_at": "2026-12-05T11:38:05Z",
+    "pushed_at": "2026-12-06T05:05:59Z",
     "license": "GPL-3.0"
   },
   {
@@ -3425,8 +3425,8 @@
     "html_url": "https://github.com/Loyalsoldier/clash-rules",
     "description": "🦄️ 🎃 👻 Clash Premium 规则集(RULE-SET)，兼容 ClashX Pro、Clash for Windows 等基于 Clash Premium 内核的客户端。",
     "language": null,
-    "stargazers_count": 29635,
-    "forks_count": 2231,
+    "stargazers_count": 29646,
+    "forks_count": 2232,
     "topics": [
       "adblock",
       "adguard",
@@ -3449,7 +3449,7 @@
     "archived": false,
     "fork": false,
     "created_at": "2020-07-30T23:53:49Z",
-    "pushed_at": "2026-12-04T22:35:02Z",
+    "pushed_at": "2026-12-05T22:34:44Z",
     "license": "GPL-3.0"
   },
   {
@@ -3457,7 +3457,7 @@
     "html_url": "https://github.com/orz12/PiliPalaX",
     "description": "PiliPalaX 是使用Flutter开发的BiliBili第三方客户端，感谢使用，欢迎Star。",
     "language": "Dart",
-    "stargazers_count": 3385,
+    "stargazers_count": 3381,
     "forks_count": 100,
     "topics": [],
     "archived": true,
@@ -3509,8 +3509,8 @@
     "html_url": "https://github.com/SPlayer-Dev/SPlayer",
     "description": "🎵 A cross-platform music player with Jellyfin / Navidrome / Emby media server support, word-by-word lyrics, desktop & taskbar lyrics, cloud music drive, local library management, audio spectrum visualization and mobile-friendly UI. 简约的跨平台音乐播放器，支持逐字歌词、桌面歌词、任务栏歌词、云盘音乐、本地音乐管理及流媒体播放",
     "language": "TypeScript",
-    "stargazers_count": 7349,
-    "forks_count": 1192,
+    "stargazers_count": 7348,
+    "forks_count": 1190,
     "topics": [
       "cross-platform",
       "emby",
@@ -3541,8 +3541,8 @@
     "html_url": "https://github.com/Meloong-Git/PCL",
     "description": "Minecraft 启动器 Plain Craft Launcher（PCL）。",
     "language": "Visual Basic .NET",
-    "stargazers_count": 9917,
-    "forks_count": 1677,
+    "stargazers_count": 9933,
+    "forks_count": 1680,
     "topics": [
       "launcher",
       "minecraft",
@@ -3551,7 +3551,7 @@
     "archived": false,
     "fork": false,
     "created_at": "2022-07-26T15:43:26Z",
-    "pushed_at": "2026-12-05T11:49:57Z",
+    "pushed_at": "2026-12-05T14:30:49Z",
     "license": "NOASSERTION"
   },
   {
@@ -3559,7 +3559,7 @@
     "html_url": "https://github.com/Anduin2017/HowToCook",
     "description": "Programmer's guide about how to cook at home.",
     "language": null,
-    "stargazers_count": 104555,
+    "stargazers_count": 104583,
     "forks_count": 11244,
     "topics": [
       "chinese",
@@ -3598,8 +3598,8 @@
     "html_url": "https://github.com/open-ani/animeko",
     "description": "集找番、追番、看番的一站式弹幕追番平台，云收藏同步 (Bangumi)，离线缓存，BitTorrent，弹幕云过滤。100% Kotlin/Compose Multiplatform",
     "language": "Kotlin",
-    "stargazers_count": 22330,
-    "forks_count": 685,
+    "stargazers_count": 22371,
+    "forks_count": 686,
     "topics": [
       "android",
       "ani",
@@ -3632,8 +3632,8 @@
     "html_url": "https://github.com/clash-verge-rev/clash-verge-rev",
     "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
     "language": "TypeScript",
-    "stargazers_count": 162614,
-    "forks_count": 11700,
+    "stargazers_count": 162770,
+    "forks_count": 11706,
     "topics": [
       "clash",
       "clash-meta",
@@ -3647,7 +3647,7 @@
     "archived": false,
     "fork": false,
     "created_at": "2023-11-21T18:24:03Z",
-    "pushed_at": "2026-12-05T09:56:08Z",
+    "pushed_at": "2026-12-06T08:05:41Z",
     "license": "GPL-3.0"
   },
   {
@@ -3655,8 +3655,8 @@
     "html_url": "https://github.com/MetaCubeX/mihomo",
     "description": "A simple Python Pydantic model for Honkai: Star Rail parsed data from the Mihomo API.",
     "language": "Python",
-    "stargazers_count": 36368,
-    "forks_count": 4878,
+    "stargazers_count": 36385,
+    "forks_count": 4887,
     "topics": [
       "honkai-star-rail",
       "mihomo",
@@ -3695,8 +3695,8 @@
     "html_url": "https://github.com/lizongying/my-tv",
     "description": "我的电视 电视直播软件，安装即可使用",
     "language": "C",
-    "stargazers_count": 31960,
-    "forks_count": 3573,
+    "stargazers_count": 31963,
+    "forks_count": 3570,
     "topics": [
       "iptv",
       "my-tv",
@@ -3714,8 +3714,8 @@
     "html_url": "https://github.com/massgravel/Microsoft-Activation-Scripts",
     "description": "Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS activation methods, along with advanced troubleshooting.",
     "language": "Batchfile",
-    "stargazers_count": 202136,
-    "forks_count": 19040,
+    "stargazers_count": 202234,
+    "forks_count": 19044,
     "topics": [
       "activator",
       "hwid",
@@ -3745,8 +3745,8 @@
     "html_url": "https://github.com/LC044/WeChatMsg",
     "description": null,
     "language": null,
-    "stargazers_count": 42378,
-    "forks_count": 5431,
+    "stargazers_count": 42374,
+    "forks_count": 5432,
     "topics": [
       "chatgpt",
       "llms",
@@ -3788,7 +3788,7 @@
     "html_url": "https://github.com/Loyalsoldier/v2ray-rules-dat",
     "description": "🦄 🎃 👻 V2Ray 路由规则文件加强版，可代替 V2Ray 官方 geoip.dat 和 geosite.dat，适用于 V2Ray、Xray-core、mihomo(Clash-Meta)、hysteria、Trojan-Go 和 leaf。Enhanced edition of V2Ray rules dat files, applicable to V2Ray, Xray-core, mihomo(Clash-Meta), hysteria, Trojan-Go and leaf.",
     "language": null,
-    "stargazers_count": 21184,
+    "stargazers_count": 21187,
     "forks_count": 2795,
     "topics": [
       "adblock",
@@ -3815,7 +3815,7 @@
     "archived": false,
     "fork": false,
     "created_at": "2019-12-10T03:19:35Z",
-    "pushed_at": "2026-12-04T22:05:02Z",
+    "pushed_at": "2026-12-05T22:04:54Z",
     "license": "GPL-3.0"
   },
   {
@@ -3823,7 +3823,7 @@
     "html_url": "https://github.com/SukkaW/Surge",
     "description": "Rule Snippet & Rule Set for Surge / Mihomo (Clash.Meta) / Clash Premium (Dreamacro) / sing-box / Surfboard for Android / Stash",
     "language": "TypeScript",
-    "stargazers_count": 4776,
+    "stargazers_count": 4779,
     "forks_count": 336,
     "topics": [
       "clash",
@@ -3844,7 +3844,7 @@
     "archived": false,
     "fork": false,
     "created_at": "2020-12-21T15:43:56Z",
-    "pushed_at": "2026-12-05T06:56:22Z",
+    "pushed_at": "2026-12-05T16:28:44Z",
     "license": "AGPL-3.0"
   },
   {
@@ -3875,7 +3875,7 @@
     "html_url": "https://github.com/XIU2/TrackersListCollection",
     "description": "🎈 Updated daily! A list of popular BitTorrent Trackers! / 每天更新！全网热门 BT Tracker 列表！",
     "language": null,
-    "stargazers_count": 32501,
+    "stargazers_count": 32502,
     "forks_count": 1789,
     "topics": [
       "aria2",
@@ -3893,7 +3893,7 @@
     "archived": false,
     "fork": false,
     "created_at": "2019-10-03T15:55:07Z",
-    "pushed_at": "2026-12-05T00:10:57Z",
+    "pushed_at": "2026-12-06T00:12:06Z",
     "license": "GPL-3.0"
   },
   {
@@ -3952,7 +3952,7 @@
     "html_url": "https://github.com/ByteLegend/ByteLegend",
     "description": "Enjoy programming while playing a game.",
     "language": "Java",
-    "stargazers_count": 3679,
+    "stargazers_count": 3678,
     "forks_count": 143,
     "topics": [
       "game",
